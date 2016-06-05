@@ -1,1 +1,1 @@
-Welcome to the MinecraftCloudSystem.github.io wiki!
+Welcome to the MinecraftCloudSystem Wiki!
